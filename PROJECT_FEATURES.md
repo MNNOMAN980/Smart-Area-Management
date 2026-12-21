@@ -7,3 +7,7 @@ Implemented registration and login for service organizations.
 Implemented registration and login for service workers.
 **Status: Implemented (T-36)**
 
+## T-01: Super Admin Login
+Implemented secure login for the Super Admin.
+**Status: Implemented (T-01)**
+
