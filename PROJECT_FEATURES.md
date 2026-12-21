@@ -11,3 +11,7 @@ Implemented registration and login for service workers.
 Implemented secure login for the Super Admin.
 **Status: Implemented (T-01)**
 
+## T-45: Volunteer Registration and Login
+Implemented registration and login for volunteers.
+**Status: Implemented (T-45)**
+
